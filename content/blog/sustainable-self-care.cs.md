@@ -1,6 +1,6 @@
 ---
 date: 2023-06-01T00:00:00+01:00
-title: "Udržitelná péče o sebe"
+title: "Udržitelný život"
 description: "Od semínka ke květu za 60 sekund"
 imageFront: "images/blog/sustainable-self-care/brain-plant.jpg"
 imageFrontHeight: "260"

@@ -10,12 +10,13 @@ imageHeader: "images/blog/bruteforce-chain-catch-up/bruteforce-header.png"
 New year, new blog post! The Chinese are known for large scale operations, let's study their techniques.
 They usually identify a weak spot and use brute-force and resources to solve it. I am not saying it's lovely but
 it is efficient. So, what is the weak spot of most blockchain wallets or explorers? It is definitely disk IO bottleneck. 
-And what is the brute-force and resources necessary to solve it? Effiecient storage. Chain sizes vary from tens of GBs up to many TBs. 
-In my opition, the solution is sharding by `(address,asset_id)`, such that each chain is indexed in hours, not days. 
-This way the explorers and wallets can evolve without suffering from binary lock-in and inability to reindex chains quickly. 
-Chains evolve, explorers and wallets need to evolve too, it is a marathon :
+And what is the brute-force and resources necessary to solve it? Effiecient storage. Chain sizes vary from tens of GBs up to many TBs
+and if you wanted to run ~ 10 chains you would need multiple beefy machines and that is aweful to maintain.
+In my opition, the solution is to have 1 dev and 1 prod machine only and leverage sharding by `(address,asset_id)`, 
+such that each chain is indexed in hours, not days. This way the explorers and wallets can evolve without suffering from
+binary lock-in and inability to reindex chains quickly. Chains evolve, explorers and wallets need to evolve too, it is a marathon :
 
-They would buy a solid board like [ASUS Pro WS WRX90E-SAGE SE](https://smicro.cz/asus-pro-ws-wrx90e-sage-se-amd-wrx90-90mb1fw0-m0eay0)
+They would buy a solid board like [ASUS Pro WS WRX90E-SAGE SE](https://smicro.cz/asus-pro-ws-wrx90e-sage-se-amd-wrx90-90mb1fw0-m0eay0) or [WRX90 WS EVO](https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.cz.asp)
 where you can attach up to ~ 32 NVMe gen 5 drives mostly through Asus Hyper M.2 x16 Gen 5 and passive bifurcation 
 (not RAID0, because it only helps with sequential writes). WRX90 + Threadripper Pro :
 - CPU provides `128 PCIe 5.0` lanes 
