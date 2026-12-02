@@ -47,7 +47,7 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - name: Install Node.js dependencies
-        run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+        run: npm ci
       - name: Install Graphviz (for dot-slides)
         run: sudo apt-get update && sudo apt-get install -y graphviz
       - name: Build dot-slides presentations

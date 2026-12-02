@@ -16,7 +16,7 @@ In my opition, the solution is to have 1 dev and 1 prod machine only and leverag
 such that each chain is indexed in hours, not days. This way the explorers and wallets can evolve without suffering from
 binary lock-in and inability to reindex chains quickly. Chains evolve, explorers and wallets need to evolve too, it is a marathon :
 
-They would buy a solid board like [ASUS Pro WS WRX90E-SAGE SE](https://smicro.cz/asus-pro-ws-wrx90e-sage-se-amd-wrx90-90mb1fw0-m0eay0) or [WRX90 WS EVO](https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.cz.asp)
+They would buy a solid board like [ASUS Pro WS WRX90E-SAGE SE](https://smicro.cz/asus-pro-ws-wrx90e-sage-se-amd-wrx90-90mb1fw0-m0eay0) or [AsRock WRX90 WS EVO](https://www.asrock.com/mb/AMD/WRX90%20WS%20EVO/index.cz.asp)
 where you can attach up to ~ 32 NVMe gen 5 drives mostly through Asus Hyper M.2 x16 Gen 5 and passive bifurcation 
 (not RAID0, because it only helps with sequential writes). WRX90 + Threadripper Pro :
 - CPU provides `128 PCIe 5.0` lanes 
