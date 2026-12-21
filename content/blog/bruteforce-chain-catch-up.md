@@ -42,9 +42,18 @@ Note that this can be done with EVM block chains in parallel, one writer thread 
 EVM chains work great both with BTree engines and LSM Tree engines and that's where you see sub-linear ~ `y = 0.9x` 
 scaling with sharding if you have enough CPU cores and RAM.
 
-I would personally not use sharding for UTXO chains because parallelization is not easy due to prevouts resolution and crossing 
-async boundary is not feasible. Also there is huge skew in address distribution in UTXO chains and it cannot be easily fixed 
-by `(address, asset_id)` if there are no assets.
+I used to think sharding does not work for UTXO chains, because every input has to be resolved to the output it spends (prevout)
+before its address rows can be written, and because the address distribution of UTXO chains is heavily skewed with no `asset_id`
+to spread it. It turned out both can be solved, and UTXO chains (Bitcoin, Bitcoin Cash, Litecoin, Cardano) are sharded too :
+- prevout resolution is a separate stage that resolves the *next* batch on its own thread while the current batch is being
+  written, against the store plus an in-memory overlay of the batch in flight, so shard writers never wait for it.
+  Lookups (`txid → position → output → address`) go in a few batched `multi_get` rounds fanned out over all shards instead
+  of one random read per input. And Bitcoin Core 30+ / BCHN 29+ serve the prevouts of a block themselves (`/rest/spenttxouts`),
+  so most inputs need no index read at all
+- only address data is sharded by address : an address is named by a compact 8-byte pointer (`height‖tx_index‖slot` of the tx
+  that first paid it) and its balance, history and UTXO rows live on the shard of its script hash. Tx data (tx records, outputs,
+  spends, tx bodies) is sharded by block height instead, so a mining pool or an exchange hot wallet makes only its own address
+  rows hot, not the outputs and spends of every tx it touches
 
 What about replication in case an ssd dies? 2 servers are minimum, otherwise you cannot recover from a disk failure.
 We simply need to manually rsync that partition from a healthy server indexed at the same height, eg. rest-api calls pause/resume endpoints :  
@@ -76,5 +85,5 @@ however my philosophy is simply to pick the minimal and right principles for tam
 query even arbitrary mining pool, dex or exchange addresses with millions of value transfers in real-time. 
 
 This is what's coming in the rewrite of [redbit](https://github.com/pragmaxim-com/redbit), where I currently indexed whole
-Ethereum including all tokens on my old PCI gen 3 server under 24 hours with 8 shards/ssds. Otherwise it would take 4 days.
+Ethereum including 1.3TB worth of relationships and data on my old PCI gen 3 server under 24 hours with 8 shards/ssds. Otherwise it would take 4 days.
 I could basically reuse 7 years old sloppy server and compete with new one for $10k. 
