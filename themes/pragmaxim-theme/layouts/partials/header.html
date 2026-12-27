@@ -21,7 +21,7 @@
           data-bs-target="#navbarSupportedContent, #header"
           aria-controls="navbarSupportedContent"
           aria-expanded="false"
-          aria-label="Toggle navigation"
+          aria-label="{{ i18n "toggle_navigation" }}"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -37,6 +37,7 @@
               >
             </li>
             {{ end }}
+            {{ partial "language-switcher.html" . }}
           </ul>
         </div>
       </div>

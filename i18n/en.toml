@@ -1,0 +1,14 @@
+[slides]
+other = "{{ .Count }} slides"
+[open_in_new_tab]
+other = "Open in new tab"
+[dot_source]
+other = ".dot source"
+[not_found_title]
+other = "Page not found"
+[not_found_text]
+other = "Sorry, but the page you were looking for could not be found."
+[back_home]
+other = "Back to homepage"
+[toggle_navigation]
+other = "Toggle navigation"

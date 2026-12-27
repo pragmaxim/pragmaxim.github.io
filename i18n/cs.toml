@@ -1,0 +1,16 @@
+[slides]
+one = "{{ .Count }} snímek"
+few = "{{ .Count }} snímky"
+other = "{{ .Count }} snímků"
+[open_in_new_tab]
+other = "Otevřít v nové záložce"
+[dot_source]
+other = "Zdroj .dot"
+[not_found_title]
+other = "Stránka nenalezena"
+[not_found_text]
+other = "Omlouváme se, ale hledaná stránka neexistuje."
+[back_home]
+other = "Zpět na úvodní stránku"
+[toggle_navigation]
+other = "Přepnout navigaci"

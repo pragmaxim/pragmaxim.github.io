@@ -1,0 +1,15 @@
+{{- /* Links to this page in the other languages, or to the closest parent that has a translation. */ -}}
+{{- $page := . -}}
+{{- if eq .Kind "404" }}{{ $page = .Site.Home }}{{ end -}}
+{{- range hugo.Sites -}}
+  {{- $lang := .Language.Lang -}}
+  {{- if ne $lang $page.Site.Language.Lang -}}
+    {{- $target := .Home -}}
+    {{- range $candidate := $page.Ancestors.Reverse | append $page -}}
+      {{- range where $candidate.Translations "Lang" $lang }}{{ $target = . }}{{ end -}}
+    {{- end }}
+<li class="nav-item nav-item--language">
+  <a class="nav-link" href="{{ $target.RelPermalink }}" lang="{{ $lang }}" hreflang="{{ $lang }}" aria-label="{{ .Language.Label }}">{{ upper $lang }}</a>
+</li>
+  {{- end -}}
+{{- end -}}

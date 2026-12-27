@@ -85,7 +85,7 @@ experience:
   button3:
     icon: "icon-arrow-right"
     btnText: "All clients"
-    URL: "/experience"
+    URL: "experience/"
 
 # Values
 blog:

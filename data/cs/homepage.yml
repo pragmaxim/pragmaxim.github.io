@@ -73,7 +73,7 @@ experience:
     alt: ""
     x: "images/experience/px-logo-tear-narrow-blur-shadow-640.png"
     _2x: "images/experience/px-logo-tear-narrow-blur-shadow-1280.png"
-  description: "Aktuálně zkoumám a implementuji <a target='_blank' href='https://github.com/pragmaxim-com'>blockchainový explorer</a>"
+  description: "Aktuálně zkoumám a implementuji <a target='_blank' href='https://github.com/pragmaxim-com'>blockchainový explorer</a> a vyvíjím <a target='_blank' href='https://github.com/trezor/blockbook'>Blockbook</a> v <a target='_blank' href='https://trezor.io/'>Trezoru</a>"
   button:
     icon: "icon-linkedin-fill"
     btnText: "LinkedIn"
@@ -85,7 +85,7 @@ experience:
   button3:
     icon: "icon-arrow-right"
     btnText: "Všichni klienti"
-    URL: "/experience"
+    URL: "experience/"
 
 # Values
 blog:
