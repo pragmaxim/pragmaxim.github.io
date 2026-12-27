@@ -1,0 +1,17 @@
+<div class="experience__date">{{ .Params.duration }} @ {{ .Params.location }}</div>
+<div class="experience__headline">
+  {{ $logo := resources.Get .Params.logo }}
+  {{ $label := .Params.website | default .Params.company }}
+  {{ if .Params.website }}
+  <a class="experience__company" href="https://{{ .Params.website }}/">
+  {{ else }}
+  <span class="experience__company">
+  {{ end }}
+    <img class="img-responsive" src="{{ $logo.RelPermalink }}" height="40" alt="" />
+    <span class="experience__company-label">{{ $label }}</span>
+  {{ if .Params.website }}</a>{{ else }}</span>{{ end }}
+  <span class="experience__separator" aria-hidden="true">|</span>
+  <a class="experience__role" href="{{ .Permalink }}">
+    <span class="experience__title">{{ .Params.jobTitle }}</span>
+  </a>
+</div>

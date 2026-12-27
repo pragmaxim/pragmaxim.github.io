@@ -7,11 +7,10 @@
         </h3>
         <div class="row row--padded mb-0">
             {{ $items := (where .Site.RegularPages.ByDate.Reverse "Type" "presentations") }}
-            {{ $count := len $items }}
             {{ range first 3 $items }}
             {{ $href := or .Params.presentationUrl .Permalink }}
             <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
-                <a href="{{ $href | relURL }}" target="_blank" rel="noopener">
+                <a href="{{ .Permalink }}">
                     <div class="blog__title">{{ .Title }}</div>
                 </a>
                 <p class="blog__description">
@@ -34,13 +33,9 @@
                 {{ end }}
             </div>
             {{ end }}
-            {{ if gt $count 3 }}
             <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
-                {{ $extra := sub $count 3 }}
-                {{ $moreLabel := $homepage.presentations.more_label | default "And %d more" }}
-                <a href="{{ relLangURL "presentations" }}">{{ printf $moreLabel $extra }}</a>
+                <a href="{{ relLangURL "presentations/" }}">{{ $homepage.presentations.all_label }}</a>
             </div>
-            {{ end }}
         </div>
     </div>
 </section>

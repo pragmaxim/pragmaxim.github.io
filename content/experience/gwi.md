@@ -7,7 +7,8 @@ company: "Globalwebindex"
 location: "London"
 duration: "2015-2021"
 logo: "images/clients/gwi.png"
-url: "gwi.com/"
+website: "gwi.com"
+aliases: ["/gwi.com/"]
 ---
 ### Node core development and research
 
