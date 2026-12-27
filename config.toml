@@ -162,6 +162,9 @@ theme = "pragmaxim-theme"
 
   sections = ["showcase", "about", "education", "experience", "values", "blog", "presentations", "client-and-work", "cooperation", "contact"]
 
+  # Public key of the Cloudflare Turnstile widget on the contact form
+  turnstileSiteKey = "0x4AAAAAAHEjNTcqTJ9ZEGtM"
+
   [params.seo]
     twitter = "@pragmaxim"
 

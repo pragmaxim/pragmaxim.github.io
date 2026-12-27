@@ -24,6 +24,15 @@
                                 <textarea name="message" id="message" cols="30" rows="3" placeholder="{{ $homepage.contact.form.message }}" aria-label="{{ $homepage.contact.form.message }}" minlength="10" maxlength="5000" required ></textarea>
                             </div>
                         </div>
+                        {{/* Formspree has the secret key and rejects a message without a valid token */}}
+                        {{ with site.Params.turnstileSiteKey }}
+                        <div class="row pt-4">
+                            <div class="col-12 text-center">
+                                <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+                                <div class="cf-turnstile" data-sitekey="{{ . }}" data-action="contact" data-theme="light" data-language="{{ site.Language.Lang }}"></div>
+                            </div>
+                        </div>
+                        {{ end }}
                         <div class="row pt-4">
                             <div class="col-12 text-center">
                                 <button type="submit" class="btn btn-primary">
