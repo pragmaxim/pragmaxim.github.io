@@ -9,12 +9,12 @@
     {{ partial "header.html" . }} {{ partial "breadcrumb.html" . }}
 
     {{ $homepage := partial "homepage-data.html" . }}
-    <section id="presentations" class="section rad-animation-group section--border-bottom">
+    <section id="presentations" class="section section--border-bottom">
       <div class="container">
-        <h3 class=" rad-animation-group rad-fade-down">
+        <h3>
           {{ $homepage.presentations.title }}
         </h3>
-        <div class="row row--padded mb-0 rad-fade-down">
+        <div class="row row--padded mb-0">
           {{ range where .Site.RegularPages.ByDate.Reverse "Type" "presentations" }}
           {{ $href := or .Params.presentationUrl .Permalink }}
           <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">

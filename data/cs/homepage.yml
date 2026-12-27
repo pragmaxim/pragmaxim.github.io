@@ -20,15 +20,6 @@ showcase:
     alt: "px-logo"
     x: "images/showcase/px-logo-flapless-narrow-blur-shadow-640.png"
     _2x: "images/showcase/px-logo-flapless-narrow-blur-shadow-1280.png"
-  imageMobile:
-    alt: "Profilová fotka Jakuba Lišky"
-    x: "images/px-logo-blur-640.png"
-
-  button:
-    icon: "icon-mail-fill"
-    btnText: "Kontakt"
-    URL: "#contact"
-
   socialLinks:
     - icon: "github"
       URL: "https://github.com/pragmaxim-com"
@@ -56,10 +47,6 @@ about:
           Aplikovat technologie, které mám rád, smysluplně a eticky mi přináší radost, smysl a dělám to s potěšením."
   ending: "Lze mě považovat za fullstack vývojáře s potenciálem vést, se kterým věci dotáhnete pomocí správných nástrojů a řešení
           až ke kořenům problémů prostřednictvím softwarového vývoje řízeného \"High Value Delivery\" principem."
-  button:
-    icon: "icon-smile-fill"
-    btnText: "O mně"
-    URL: "https://www.linkedin.com/in/jakubliska/"
   image:
     x: "images/about/jakub.jpg"
     _2x: "images/about/jakub@2x.jpg"
