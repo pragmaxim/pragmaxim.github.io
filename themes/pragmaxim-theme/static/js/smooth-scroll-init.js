@@ -1,27 +1,13 @@
-const scroll = new SmoothScroll('a[href*="#"]');
-const navLinks = document.querySelectorAll('a.nav-link');
-navLinks.forEach(navLink => {
-  navLink.addEventListener('click', (e) => {
-    const navbar = document.querySelectorAll('.navbar-collapse');
-    if (navbar && navbar.hasClass('show')) {
-      simulateClick(document.querySelector('.navbar-toggler'));
-    }
-  });    
-});
+// Keeps the section title clear of the fixed header; matches scroll-margin-top in custom.css.
+const scroll = new SmoothScroll('a[href*="#"]', { offset: 40 });
 
-/**
- * Simulate a click event.
- * @public
- * @param {Element} elem  the element to simulate a click on
- * @see https://gomakethings.com/how-to-simulate-a-click-event-with-javascript/
- */
-var simulateClick = function (elem) {
-	// Create our event (with options)
-	var evt = new MouseEvent('click', {
-		bubbles: true,
-		cancelable: true,
-		view: window
-	});
-	// If cancelled, don't dispatch our event
-	var canceled = !elem.dispatchEvent(evt);
-};
+// On mobile the open menu covers the whole viewport, so following a link has to close it.
+const menu = document.querySelector('.navbar-collapse');
+const menuToggler = document.querySelector('.navbar-toggler');
+document.querySelectorAll('.header a.nav-link').forEach(navLink => {
+  navLink.addEventListener('click', () => {
+    if (menu.classList.contains('show')) {
+      menuToggler.click();
+    }
+  });
+});
