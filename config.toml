@@ -26,6 +26,9 @@ theme = "pragmaxim-theme"
     source = "dot-slides/runtime.css"
     target = "static/dot-slides/runtime.css"
   [[module.mounts]]
+    source = "node_modules/github-markdown-css/github-markdown-light.css"
+    target = "assets/css/github-markdown.css"
+  [[module.mounts]]
     source = "node_modules/mermaid/dist/mermaid.min.js"
     target = "assets/js/library/mermaid.min.js"
 
@@ -104,6 +107,8 @@ theme = "pragmaxim-theme"
   URL = "css/main.css"
   [[params.plugins.css]]
   URL = "css/rad-icons.css"
+  [[params.plugins.css]]
+  URL = "css/github-markdown.css"
   [[params.plugins.css]]
   URL = "css/custom.css"
 
