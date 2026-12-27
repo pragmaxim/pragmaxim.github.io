@@ -42,6 +42,11 @@ html body ::selection{
     margin-top: 0;
 }
 
+/* Links from other pages: keep the section title clear of the fixed header */
+.section[id]{
+    scroll-margin-top: 40px;
+}
+
 #breadcrumb-bar{
     position: relative;
     padding-top: 120px;
