@@ -1,9 +1,10 @@
 baseURL = "https://www.pragmaxim.com/"
 title = "Pragmaxim"
-languageCode = "en-us"
+locale = "en-us"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 theme = "pragmaxim-theme"
 
 # Module mounts — expose the dot-slides built artifacts at /dot-slides/presentations/.
@@ -25,13 +26,13 @@ theme = "pragmaxim-theme"
 # Languages
 [languages]
   [languages.en]
-    languageName = "English"
-    languageCode = "en-us"
+    label = "English"
+    locale = "en-us"
     weight = 1
 
   [languages.cs]
-    languageName = "Čeština"
-    languageCode = "cs-cz"
+    label = "Čeština"
+    locale = "cs-cz"
     weight = 2
     [[languages.cs.menu.header]]
       name = "Klienti"
