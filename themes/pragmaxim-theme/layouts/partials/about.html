@@ -1,7 +1,7 @@
 {{ $homepage := partial "homepage-data.html" . }}
 {{ if $homepage.about.enable }}
-<section class="section rad-animation-group pb-0" id="about">
-  <div class="container rad-fade-down">
+<section class="section pb-0" id="about">
+  <div class="container">
     <div class="row d-flex flex-column-reverse flex-md-row">
       <div class="col-12 col-md-6">
         {{ $img := resources.Get $homepage.about.image.x }}

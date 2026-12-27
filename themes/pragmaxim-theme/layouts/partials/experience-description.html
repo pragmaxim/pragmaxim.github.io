@@ -1,7 +1,7 @@
 {{ $homepage := partial "homepage-data.html" . }}
 <div class="container-experience">
   <div class="row">
-    <h3 class="rad-fade-down">{{ $homepage.experience.title }}</h3>
+    <h3>{{ $homepage.experience.title }}</h3>
     <p class="lead">{{ $homepage.experience.description | safeHTML }}</p>
   </div>
   <div class="row">
