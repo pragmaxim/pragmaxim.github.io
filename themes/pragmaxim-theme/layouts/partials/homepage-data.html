@@ -1,7 +1,7 @@
-{{- $homepage := .Site.Data.homepage -}}
-{{- if .Site.IsMultiLingual -}}
+{{- $homepage := hugo.Data.homepage -}}
+{{- if hugo.IsMultilingual -}}
   {{- $lang := .Site.Language.Lang -}}
-  {{- with index .Site.Data $lang -}}
+  {{- with index hugo.Data $lang -}}
     {{- if .homepage -}}
       {{- $homepage = .homepage -}}
     {{- end -}}

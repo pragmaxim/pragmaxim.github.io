@@ -1,6 +1,6 @@
 <!-- inject:../components/baseHead/baseHeadStart.html -->
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.LanguageCode | default .Site.LanguageCode }}">
+<html lang="{{ .Site.Language.Locale }}">
   <head>
     {{ partial "head.html" . }} {{ partial "head_custom.html" . }}
   </head>
@@ -18,10 +18,10 @@
           {{ range where .Site.RegularPages.ByDate.Reverse "Type" "blog" }}
           <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
             <a href="{{.Permalink}}">
-              <div class="blog__title">{{ .Params.title }}</div>
+              <div class="blog__title">{{ .Title }}</div>
             </a>
             <p class="blog__description">
-              {{ .Params.description }}
+              {{ .Description }}
             </p>
           </div>
           <div class="col-12 col-md-6 pl-md-0 text-center">

@@ -12,8 +12,6 @@
 {{- $description := "" -}}
 {{- if .Description -}}
   {{- $description = .Description -}}
-{{- else if .Params.description -}}
-  {{- $description = .Params.description -}}
 {{- else if and .IsPage .Summary -}}
   {{- $description = .Summary -}}
 {{- else -}}
@@ -57,7 +55,7 @@
 {{- if $ogImage -}}
   {{- $twitterCard = "summary_large_image" -}}
 {{- end -}}
-{{- $locale := .Site.Language.LanguageCode | default .Site.LanguageCode -}}
+{{- $locale := .Site.Language.Locale -}}
 
 <!-- endinject -->
 <title>{{ $pageTitle }}</title>
@@ -110,7 +108,7 @@
   {{- end }}
 {{- end }}
 
-{{ $critical := resources.Get "css/critical.css" | resources.ToCSS | resources.Minify }}
+{{ $critical := resources.Get "css/critical.css" | resources.Minify }}
 <style data-generator="critical-css">
 {{ $critical.Content | safeCSS }}
 </style>
@@ -128,9 +126,9 @@
 
 
 <!-- Purge CSS -->
-{{ $css := $cssBundle | resources.PostCSS }} 
+{{ $css := $cssBundle | css.PostCSS }} 
 {{ if hugo.IsProduction }} 
-    {{ $css = $css | minify | fingerprint | resources.PostProcess }} 
+    {{ $css = $css | minify | fingerprint }} 
 {{ end }}
 
 <link

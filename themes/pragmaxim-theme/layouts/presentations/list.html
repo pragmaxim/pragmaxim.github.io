@@ -1,6 +1,6 @@
 <!-- inject:../components/baseHead/baseHeadStart.html -->
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.LanguageCode | default .Site.LanguageCode }}">
+<html lang="{{ .Site.Language.Locale }}">
   <head>
     {{ partial "head.html" . }} {{ partial "head_custom.html" . }}
   </head>
@@ -19,10 +19,10 @@
           {{ $href := or .Params.presentationUrl .Permalink }}
           <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
             <a href="{{ $href | relURL }}" target="_blank" rel="noopener">
-              <div class="blog__title">{{ .Params.title }}</div>
+              <div class="blog__title">{{ .Title }}</div>
             </a>
             <p class="blog__description">
-              {{ .Params.description }}
+              {{ .Description }}
             </p>
             {{ if .Params.slideCount }}
             <p class="blog__description"><small>{{ .Params.slideCount }} slides</small></p>
@@ -33,7 +33,7 @@
             <div class="values__item">
               <a href="{{ $href | relURL }}" target="_blank" rel="noopener">
                 <img src="{{ .Params.thumbUrl | relURL }}"
-                     alt="{{ .Params.title }}"
+                     alt="{{ .Title }}"
                      class="img-responsive"
                      style="max-height:220px; width:auto; margin:0 auto; background:#fff; padding:8px; border-radius:6px;" />
               </a>
