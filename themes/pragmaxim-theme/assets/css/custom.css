@@ -301,3 +301,8 @@ pre code,
 .blog__content p + ol {
     margin-top: -16px;
 }
+
+/* Language switcher: set apart from the page links */
+.header .navbar .nav-item--language .nav-link{
+    color: #00688f;
+}

@@ -28,11 +28,11 @@
             </div>
             <p class="mt-2">
               <a href="{{ .Params.presentationUrl | relURL }}" target="_blank" rel="noopener">
-                Open in new tab ↗
+                {{ i18n "open_in_new_tab" }} ↗
               </a>
               {{ if .Params.sourceUrl }}
               · <a href="{{ .Params.sourceUrl }}" target="_blank" rel="noopener">
-                .dot source ↗
+                {{ i18n "dot_source" }} ↗
               </a>
               {{ end }}
             </p>

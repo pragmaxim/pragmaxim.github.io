@@ -1,1 +1,3 @@
-single.html
+---
+title: "Blog"
+---

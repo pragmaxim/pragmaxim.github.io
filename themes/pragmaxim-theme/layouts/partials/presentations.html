@@ -17,7 +17,7 @@
                     {{ .Description }}
                 </p>
                 {{ if .Params.slideCount }}
-                <p class="blog__description"><small>{{ .Params.slideCount }} slides</small></p>
+                <p class="blog__description"><small>{{ i18n "slides" (int .Params.slideCount) }}</small></p>
                 {{ end }}
             </div>
             <div class="col-12 col-md-6 pl-md-0 text-center">
