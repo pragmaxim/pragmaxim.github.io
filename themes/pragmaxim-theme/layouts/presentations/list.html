@@ -18,7 +18,7 @@
           {{ range where .Site.RegularPages.ByDate.Reverse "Type" "presentations" }}
           {{ $href := or .Params.presentationUrl .Permalink }}
           <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
-            <a href="{{ $href | relURL }}" target="_blank" rel="noopener">
+            <a href="{{ .Permalink }}">
               <div class="blog__title">{{ .Title }}</div>
             </a>
             <p class="blog__description">

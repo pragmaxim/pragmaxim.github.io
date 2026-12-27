@@ -177,7 +177,7 @@ theme = "pragmaxim-theme"
     char9 = "m"
 
 [params.footer]
-      copyright = "© Pragmaxim 2023"
+      copyright = "© Pragmaxim"
 
 [markup]
   [markup.highlight]

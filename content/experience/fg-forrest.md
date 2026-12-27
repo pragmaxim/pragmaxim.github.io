@@ -7,7 +7,8 @@ company: "FG Forrest"
 location: "Prague"
 duration: "2012-2014"
 logo: "images/clients/fg.png"
-url: "fg.cz/"
+website: "fg.cz"
+aliases: ["/fg.cz/"]
 ---
 ### Mass Mailing service development
 

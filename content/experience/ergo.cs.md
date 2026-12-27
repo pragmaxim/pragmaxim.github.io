@@ -7,7 +7,8 @@ company: "Ergo Foundation"
 location: "Singapur"
 duration: "2021-2023"
 logo: "images/clients/ergo.jpeg"
-url: "ergoplatform.org/"
+website: "ergoplatform.org"
+aliases: ["/ergoplatform.org/"]
 ---
 ### Vývoj jádra uzlu a exploreru
 

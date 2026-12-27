@@ -7,7 +7,8 @@ company: "Alephium"
 location: "Switzerland"
 duration: "2024-2025"
 logo: "images/clients/alph.png"
-url: "alephium.org/"
+website: "alephium.org"
+aliases: ["/alephium.org/"]
 ---
 ### Node core development
 

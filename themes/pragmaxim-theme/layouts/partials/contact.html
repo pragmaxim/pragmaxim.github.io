@@ -33,7 +33,7 @@
                 <div class="col-12 col-md-5 contact__info text-center">
                     <div class="platform-links">
                        {{ range $homepage.showcase.socialLinks }}
-                       <a href="{{ .URL | absURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .icon }}">
+                       <a href="{{ .URL | absURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .label | default .icon }}">
                           <i class="icon-{{ .icon }}-line"></i>
                        </a>
                        {{ end }}

@@ -7,7 +7,7 @@ company: "LangBay"
 location: "Praha"
 duration: "2011-2012"
 logo: "images/clients/lang-bay.png"
-url: "langbay.io/"
+aliases: ["/langbay.io/"]
 ---
 
 ### Zakladatel startupu

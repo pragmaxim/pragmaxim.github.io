@@ -7,7 +7,7 @@ company: "Komix"
 location: "Praha"
 duration: "2009-2010"
 logo: "images/clients/komix.jpeg"
-url: "komix.cz/"
+aliases: ["/komix.cz/"]
 ---
 ### R & D
 

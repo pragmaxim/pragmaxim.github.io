@@ -7,29 +7,7 @@
                 {{ $xp := (where .Site.RegularPages.ByDate.Reverse "Type" "experience") }}
                 {{ range first 10 $xp }}
                 <div class="experience">
-                    <div class="experience__date">{{ .Params.duration }} @ {{ .Params.location }}</div>
-                    {{ $img := resources.Get .Params.logo }}
-                    <div class="experience__headline">
-                        <a class="experience__company" href="https://{{ .Params.url }}">
-                                <picture>
-                                    <source srcset="{{ $img.RelPermalink }}" type="image/webp">
-                                    <img
-                                            class="lozad img-responsive"
-                                            src="data:image/gif;base64,R0lGODlhBwACAIAAAP///wAAACH5BAEAAAEALAAAAAAHAAIAAAIDjI9YADs="
-                                            srcset="{{ $img.RelPermalink }}"
-                                            data-src="{{ $img.RelPermalink }}"
-                                            data-srcset="{{ $img.RelPermalink }}"
-                                            height="40"
-                                            alt="{{ $homepage.showcase.image.alt }}"
-                                    />
-                                </picture>
-                                <span class="experience__company-label">{{ strings.TrimSuffix "/" .Params.url }}</span>
-                        </a>
-                        <span class="experience__separator" aria-hidden="true">|</span>
-                        <a class="experience__role" href="{{.Permalink}}">
-                            <span class="experience__title">{{ .Params.jobTitle }}</span>
-                        </a>
-                    </div>
+                    {{ partial "experience-item.html" . }}
                 </div>
                 {{ end }}
             </div>
@@ -47,7 +25,7 @@
                             srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
                             data-src="{{ $img.RelPermalink }}"
                             data-srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
-                            alt="{{ $homepage.showcase.image.alt }}"
+                            alt=""
                         />
                     </picture>
                 </div>

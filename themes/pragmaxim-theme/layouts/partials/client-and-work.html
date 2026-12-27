@@ -18,7 +18,7 @@
       </div>
       <div class="col-12 col-md-6 pl-md-0 text-center">
         <div class="works__item">
-          <a href="{{ .button.URL | absURL }}">
+          {{ with .button }}<a href="{{ .URL }}" aria-label="{{ .btnText }}">{{ end }}
             <picture>
               <source srcset="{{ $img.RelPermalink }}" type="image/webp">
               <img
@@ -28,16 +28,16 @@
                 data-src="{{ $img.RelPermalink }}"
                 data-srcset="{{ $img.RelPermalink }}"
                 height="200"
-                alt="{{ $homepage.showcase.image.alt }}"
+                alt=""
               />
             </picture>
-          </a>
+          {{ if .button }}</a>{{ end }}
         </div>
       </div>
       {{ else }}
       <div class="col-12 col-md-6 pl-md-0 text-center">
         <div class="works__item">
-          <a href="{{ .button.URL | absURL }}">
+          {{ with .button }}<a href="{{ .URL }}" aria-label="{{ .btnText }}">{{ end }}
             <picture>
               <source srcset="{{ $img.RelPermalink }}" type="image/webp">
               <img
@@ -47,10 +47,10 @@
                 data-src="{{ $img.RelPermalink }}"
                 data-srcset="{{ $img.RelPermalink }}"
                 height="200"
-                alt="{{ $homepage.showcase.image.alt }}"
+                alt=""
               />
             </picture>
-          </a>
+          {{ if .button }}</a>{{ end }}
         </div>
       </div>
       <div class="col-12 col-md-6 mt-4 mt-md-0 my-md-auto">
@@ -71,7 +71,7 @@
           {{ range $homepage.client_and_work.clients }}
           {{ $img := resources.Get .logo.x }}
           <div class="clients__item">
-            <a href="{{ .url | absURL }}">
+            {{ with .url }}<a href="{{ . }}">{{ end }}
               <picture>
                 <source srcset="{{ $img.RelPermalink }}" type="image/webp">
                 <img
@@ -81,10 +81,10 @@
                   data-src="{{ $img.RelPermalink }}"
                   data-srcset="{{ $img.RelPermalink }}"
                   height="50"
-                  alt="{{ $homepage.showcase.image.alt }}"
+                  alt="{{ .alt }}"
                 />
               </picture>
-            </a>
+            {{ if .url }}</a>{{ end }}
           </div>
           {{ end }}
         </div>

@@ -17,7 +17,7 @@ showcase:
           sociálním a ekonomickým dopadem směrem k větší udržitelnosti, synergii a harmonii, včetně zdravotnictví, sociálního zabezpečení, fintechu nebo
           čehokoli eco-friendly."
   image:
-    alt: "px-logo"
+    alt: ""
     x: "images/showcase/px-logo-flapless-narrow-blur-shadow-640.png"
     _2x: "images/showcase/px-logo-flapless-narrow-blur-shadow-1280.png"
   socialLinks:
@@ -34,6 +34,7 @@ showcase:
       URL: "https://www.youtube.com/@pragmaxim5101"
 
     - icon: "dribbble"
+      label: "stackoverflow"
       URL: "https://stackoverflow.com/users/306488/lisak"
 
 
@@ -69,7 +70,7 @@ experience:
   enable: true
   title: "Klienti"
   image:
-    alt: "px-logo"
+    alt: ""
     x: "images/experience/px-logo-tear-narrow-blur-shadow-640.png"
     _2x: "images/experience/px-logo-tear-narrow-blur-shadow-1280.png"
   description: "Aktuálně zkoumám a implementuji <a target='_blank' href='https://github.com/pragmaxim-com'>blockchainový explorer</a>"
@@ -95,7 +96,7 @@ blog:
 presentations:
   enable: true
   title: "Prezentace"
-  more_label: "A dalších %d"
+  all_label: "Všechny prezentace"
 
 # Values
 values:
@@ -153,19 +154,13 @@ client_and_work:
     - logo:
         x: "images/clients/lang-bay.png"
       alt: "LangBay"
-      url: "https://www.langbay.io/"
 
     - logo:
         x: "images/clients/komix.jpeg"
       alt: "Komix"
-      url: "https://komix.cz/"
 
   works:
     - description: "Decentralizovaná aplikace pro zdravotnictví na zpracování zdravotních nároků, od doporučení praktického lékaře ke specialistovi až po úhradu zákroku pojišťovnou."
-      button:
-        icon: "icon-arrow-right"
-        btnText: "Případová studie"
-        URL: "https://github.com/pragmaxim-com/daml-healthcare"
       image:
         x: "images/works/daml7-shadow.png"
       is_even: true

@@ -17,7 +17,7 @@ showcase:
           social and economic impact towards better sustainability, synergy and harmony, including healthcare, welfare, fintech or
           anything eco-friendly."
   image:
-    alt: "px-logo"
+    alt: ""
     x: "images/showcase/px-logo-flapless-narrow-blur-shadow-640.png"
     _2x: "images/showcase/px-logo-flapless-narrow-blur-shadow-1280.png"
   socialLinks:
@@ -34,6 +34,7 @@ showcase:
       URL: "https://www.youtube.com/@pragmaxim5101"
 
     - icon: "dribbble"
+      label: "stackoverflow"
       URL: "https://stackoverflow.com/users/306488/lisak"
 
 
@@ -69,7 +70,7 @@ experience:
   enable: true
   title: "Clients"
   image:
-    alt: "px-logo"
+    alt: ""
     x: "images/experience/px-logo-tear-narrow-blur-shadow-640.png"
     _2x: "images/experience/px-logo-tear-narrow-blur-shadow-1280.png"
   description: "Currently researching and implementing <a target='_blank' href='https://github.com/pragmaxim-com'>Blockchain explorer</a> and building <a target='_blank' href='https://github.com/trezor/blockbook'>Blockbook</a> at <a target='_blank' href='https://trezor.io/'>Trezor</a>"
@@ -95,7 +96,7 @@ blog:
 presentations:
   enable: true
   title: "Presentations"
-  more_label: "And %d more"
+  all_label: "All presentations"
 
 # Values
 values:
@@ -153,19 +154,13 @@ client_and_work:
     - logo:
         x: "images/clients/lang-bay.png"
       alt: "LangBay"
-      url: "https://www.langbay.io/"
 
     - logo:
         x: "images/clients/komix.jpeg"
       alt: "Komix"
-      url: "https://komix.cz/"
 
   works:
     - description: "Decentralized Healthcare application for healthcare claims processing, starting with the referral from the Primary Care Provider to a specialist until the payment for procedure by Insurance Company."
-      button:
-        icon: "icon-arrow-right"
-        btnText: "Case Study"
-        URL: "https://github.com/pragmaxim-com/daml-healthcare"
       image:
         x: "images/works/daml7-shadow.png"
       is_even: true

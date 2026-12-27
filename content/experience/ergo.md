@@ -7,7 +7,8 @@ company: "Ergo Foundation"
 location: "Singapore"
 duration: "2021-2023"
 logo: "images/clients/ergo.jpeg"
-url: "ergoplatform.org/"
+website: "ergoplatform.org"
+aliases: ["/ergoplatform.org/"]
 ---
 ### Node core and explorer development
 

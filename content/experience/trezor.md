@@ -7,7 +7,8 @@ company: "Trezor"
 location: "Prague"
 duration: "2026-present"
 logo: "images/clients/trezor.svg"
-url: "trezor.io/"
+website: "trezor.io"
+aliases: ["/trezor.io/"]
 ---
 ### Blockbook development
 
