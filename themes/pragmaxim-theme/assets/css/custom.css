@@ -312,3 +312,75 @@ pre code,
     position: absolute;
     left: -9999px;
 }
+
+/* Diagrams: ```mermaid blocks, and the maximized view of one */
+.diagram{
+    position: relative;
+    margin: 1.6em 0;
+    padding-top: 44px; /* room for the button */
+}
+.diagram .mermaid{
+    margin: 0;
+    text-align: center;
+}
+.diagram__button{
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    background-color: #fff;
+    color: #000;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+.diagram__button:hover{
+    border-color: #00688f;
+    color: #00688f;
+}
+.diagram__open{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+/* Mermaid does not count the letter spacing of the page when it sizes the boxes */
+.mermaid,
+.diagram-viewer__stage{
+    letter-spacing: 0;
+}
+.diagram-viewer{
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background-color: #fff;
+}
+.diagram-viewer__stage{
+    width: 100%;
+    height: 100%;
+    padding: 16px;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+.diagram-viewer__stage:active{
+    cursor: grabbing;
+}
+.diagram-viewer__stage svg{
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+}
+.diagram-viewer__controls{
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    gap: 8px;
+}

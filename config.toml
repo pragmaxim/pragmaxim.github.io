@@ -8,8 +8,11 @@ disableKinds = ["taxonomy", "term"]
 theme = "pragmaxim-theme"
 
 # Module mounts — expose the dot-slides built artifacts at /dot-slides/presentations/.
-# Touching any static mount replaces Hugo's default; re-declare it here.
+# Touching any static or assets mount replaces Hugo's default; re-declare it here.
 [module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
   [[module.mounts]]
     source = "static"
     target = "static"
@@ -22,6 +25,9 @@ theme = "pragmaxim-theme"
   [[module.mounts]]
     source = "dot-slides/runtime.css"
     target = "static/dot-slides/runtime.css"
+  [[module.mounts]]
+    source = "node_modules/mermaid/dist/mermaid.min.js"
+    target = "assets/js/library/mermaid.min.js"
 
 # Languages
 [languages]

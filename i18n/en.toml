@@ -12,3 +12,15 @@ other = "Sorry, but the page you were looking for could not be found."
 other = "Back to homepage"
 [toggle_navigation]
 other = "Toggle navigation"
+[diagram]
+other = "Diagram"
+[diagram_open]
+other = "Maximize the diagram"
+[diagram_close]
+other = "Close"
+[diagram_zoom_in]
+other = "Zoom in"
+[diagram_zoom_out]
+other = "Zoom out"
+[diagram_reset]
+other = "Reset the view"
