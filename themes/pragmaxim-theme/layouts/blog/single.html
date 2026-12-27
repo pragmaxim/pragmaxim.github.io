@@ -20,9 +20,9 @@
               <div class="post__date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></div>
             </div>
             <div class="blog__header_img">
-              {{ if .Params.presentation }}
-                {{ $prez := resources.Get .Params.presentation }}
-                <iframe frameBorder="0" width="800" height="600" style="border:0" src="https://orgpad.com/s/KahOPHYllfj?embed=true"></iframe>
+              {{ with .Params.presentationUrl }}
+              <iframe class="post__presentation" src="{{ . | relURL }}" title="{{ $.Title }}" allow="fullscreen"></iframe>
+              <p><a href="{{ . | relURL }}" target="_blank" rel="noopener">{{ i18n "open_in_new_tab" }} ↗</a></p>
               {{ end }}
               {{ if .Params.imageHeader }}
                 {{ $imgHeader := resources.Get .Params.imageHeader }}

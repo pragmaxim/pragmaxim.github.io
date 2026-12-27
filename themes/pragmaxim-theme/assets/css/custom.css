@@ -230,6 +230,14 @@ div.experience{
     padding-bottom: 0;
     border-bottom: 0;
 }
+.post__presentation{
+    display: block;
+    width: 100%;
+    height: 70vh;
+    margin-bottom: 8px;
+    border: 0;
+    border-radius: 6px;
+}
 .post__date{
     padding-bottom: 24px;
     color: #59636e;
