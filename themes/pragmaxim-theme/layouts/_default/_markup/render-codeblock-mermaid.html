@@ -1,0 +1,5 @@
+{{- .Page.Store.Set "hasDiagram" true -}}
+<figure class="diagram">
+  <button class="diagram__button diagram__open" type="button" aria-label="{{ i18n "diagram_open" }}" title="{{ i18n "diagram_open" }}" hidden>⤢</button>
+  <pre class="mermaid">{{ .Inner }}</pre>
+</figure>

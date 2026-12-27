@@ -4,7 +4,7 @@ title: "Stopařův průvodce fintech světem"
 description: "Reverzní inženýrství peněžního kola"
 imageFront: "images/blog/fintech-pitfalls/money-wheel-shadow.png"
 imageFrontHeight: "200"
-presentation: "2TI-vbl_eA7"
+presentationUrl: "/dot-slides/presentations/hitchhikers_guide_branched/hitchhikers_guide_branched.html"
 ---
 
 ####  Slajdy k mé prezentaci na Functional JVM Meetup

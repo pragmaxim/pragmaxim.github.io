@@ -1,0 +1,14 @@
+{{- /* Only on pages with a ```mermaid block. The library comes from npm, see the mounts in config.toml */ -}}
+{{ if .Store.Get "hasDiagram" }}
+<dialog class="diagram-viewer" aria-label="{{ i18n "diagram" }}">
+  <div class="diagram-viewer__stage"></div>
+  <div class="diagram-viewer__controls">
+    <button class="diagram__button" type="button" data-zoom="1.4" aria-label="{{ i18n "diagram_zoom_in" }}" title="{{ i18n "diagram_zoom_in" }}">+</button>
+    <button class="diagram__button" type="button" data-zoom="0.7143" aria-label="{{ i18n "diagram_zoom_out" }}" title="{{ i18n "diagram_zoom_out" }}">−</button>
+    <button class="diagram__button" type="button" data-reset aria-label="{{ i18n "diagram_reset" }}" title="{{ i18n "diagram_reset" }}">⟲</button>
+    <button class="diagram__button" type="button" data-close aria-label="{{ i18n "diagram_close" }}" title="{{ i18n "diagram_close" }}">✕</button>
+  </div>
+</dialog>
+<script defer src="{{ (resources.Get "js/library/mermaid.min.js" | fingerprint).RelPermalink }}"></script>
+<script defer src="{{ "js/diagram.js" | relURL }}"></script>
+{{ end }}

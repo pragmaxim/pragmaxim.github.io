@@ -5,7 +5,7 @@
     {{ partial "head.html" . }} {{ partial "head_custom.html" . }}
   </head>
 
-  <body>
+  <body class="post">
     {{ partial "header.html" . }} {{ partial "breadcrumb.html" . }}
 
     <section
@@ -15,10 +15,14 @@
       <div class="container">
         <div class="row flex-column-reverse flex-md-row">
           <div class="col-12 mt-7 mt-sm-0">
+            <div class="markdown-body">
+              <h1 class="post__title">{{ .Title }}</h1>
+              <div class="post__date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></div>
+            </div>
             <div class="blog__header_img">
-              {{ if .Params.presentation }}
-                {{ $prez := resources.Get .Params.presentation }}
-                <iframe frameBorder="0" width="800" height="600" style="border:0" src="https://orgpad.com/s/KahOPHYllfj?embed=true"></iframe>
+              {{ with .Params.presentationUrl }}
+              <iframe class="post__presentation" src="{{ . | relURL }}" title="{{ $.Title }}" allow="fullscreen"></iframe>
+              <p><a href="{{ . | relURL }}" target="_blank" rel="noopener">{{ i18n "open_in_new_tab" }} ↗</a></p>
               {{ end }}
               {{ if .Params.imageHeader }}
                 {{ $imgHeader := resources.Get .Params.imageHeader }}
@@ -35,7 +39,7 @@
                 </picture>
               {{ end }}
             </div>
-            <div class="blog__content">
+            <div class="markdown-body">
               {{ .Content | safeHTML }}
             </div>
             <div class="blog__footer_img">
@@ -60,7 +64,7 @@
       </div>
     </section>
 
-    {{ partial "base-foot.html" . }}
+    {{ partial "footer.html" . }} {{ partial "base-foot.html" . }}
   </body>
 </html>
 <!-- endinject -->

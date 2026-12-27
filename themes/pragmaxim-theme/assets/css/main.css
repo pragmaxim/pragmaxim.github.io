@@ -9771,13 +9771,6 @@ html body {
     opacity: 1;
 }
 
-.blog__content {
-    margin-top: 40px;
-    font-size: 16px;
-}
-.blog__content p {
-    text-indent: 8px;
-}
 .blog__title {
     position: relative;
     font-size: 22px;
@@ -9799,13 +9792,6 @@ html body {
     }
     .blog__description {
         font-size: 20px;
-    }
-    .blog__content {
-        margin-top: 70px;
-        font-size: 18px;
-    }
-    .blog__content p {
-        text-indent: 12px;
     }
 }
 .experience__title {
@@ -10044,7 +10030,7 @@ textarea:focus {
     background-color: #fff;
     box-shadow: 0 42px 34px -16px rgba(0, 0, 0, 0.3);
 }
-.section li {
+.section li:not(.markdown-body li) {
     display: block;
     position: relative;
     padding-left: 15px;
@@ -10055,7 +10041,7 @@ textarea:focus {
     margin-bottom: 12px;
     text-align: left;
 }
-.section li::before {
+.section li:not(.markdown-body li)::before {
     content: "";
     display: block;
     position: absolute;

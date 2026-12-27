@@ -14,3 +14,15 @@ other = "Omlouváme se, ale hledaná stránka neexistuje."
 other = "Zpět na úvodní stránku"
 [toggle_navigation]
 other = "Přepnout navigaci"
+[diagram]
+other = "Diagram"
+[diagram_open]
+other = "Zvětšit diagram"
+[diagram_close]
+other = "Zavřít"
+[diagram_zoom_in]
+other = "Přiblížit"
+[diagram_zoom_out]
+other = "Oddálit"
+[diagram_reset]
+other = "Obnovit zobrazení"
