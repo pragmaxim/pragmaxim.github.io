@@ -306,3 +306,9 @@ pre code,
 .header .navbar .nav-item--language .nav-link{
     color: #00688f;
 }
+
+/* Honeypot of the contact form: out of sight, but not display:none, which bots look for */
+.contact__extra{
+    position: absolute;
+    left: -9999px;
+}
