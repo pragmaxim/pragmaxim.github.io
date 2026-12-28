@@ -22,7 +22,7 @@ Odpověď se výrazně liší podle rodiny chainů a často i podle toho, jak je
 #### EVM chainy (typu Ethereum)
 - Stav účtu: zůstatek, nonce, storage a kód kontraktu. Full node ho má jen pro nedávné bloky, starší stav vyžaduje archivní node.
 - Zůstatek **jednoho známého tokenu** voláním `balanceOf` na kontraktu přes `eth_call`.
-- Transakce a receipty podle hashe transakce. Geth takto ve výchozím nastavení dohledá posledních 2 350 000 bloků, tedy zhruba rok.
+- Transakce a receipty podle hashe transakce. Geth takto ve výchozím nastavení dohledá posledních 2 350 000 bloků, tedy zhruba rok.
 - Bloky podle čísla nebo hashe, na požádání s celými transakcemi.
 - Logy podle kontraktu a topiců v rozsahu bloků. Patří sem i převody tokenů jedné adresy, protože `from` a `to` jsou indexované topicy, poskytovatelé ale rozsah obvykle omezují.
 
