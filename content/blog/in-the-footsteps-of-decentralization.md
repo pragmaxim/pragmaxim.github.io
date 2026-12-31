@@ -4,7 +4,7 @@ title: "In the Footsteps of Decentralization"
 description: "Towards utopian society"
 imageFront: "images/blog/in-the-footsteps-of-decentralization/blockchain-shadow.png"
 imageFrontHeight: "180"
-imageHeader: "images/blog/in-the-footsteps-of-decentralization/blockchain-header.png"
+imageHeader: "images/blog/blockchain-api/blockchain-header.png"
 ---
 
 Blockchain and peer-to-peer network are built on top of strong philosophical and moral principles, solving especially

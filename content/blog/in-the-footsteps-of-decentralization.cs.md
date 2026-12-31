@@ -4,7 +4,7 @@ title: "Ve stopách decentralizace"
 description: "Směrem k utopické společnosti"
 imageFront: "images/blog/in-the-footsteps-of-decentralization/blockchain-shadow.png"
 imageFrontHeight: "180"
-imageHeader: "images/blog/in-the-footsteps-of-decentralization/blockchain-header.png"
+imageHeader: "images/blog/blockchain-api/blockchain-header.png"
 ---
 
 Blockchain a peer-to-peer síť stojí na silných filozofických a morálních
