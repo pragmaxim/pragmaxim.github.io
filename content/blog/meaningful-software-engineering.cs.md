@@ -4,6 +4,7 @@ title: "Smysluplné softwarové inženýrství"
 description: "Když už to zkoušet, začni výzkumem"
 imageFront: "images/blog/meaningful-software-engineering/yin-yang-front.png"
 imageFrontHeight: "180"
+imageHeader: "images/blog/meaningful-software-engineering/yin-yang-header.png"
 imageFooter: "images/blog/meaningful-software-engineering/yin-yang-2.png"
 ---
 

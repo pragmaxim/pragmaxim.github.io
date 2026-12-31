@@ -4,6 +4,7 @@ title: "Meaningful Software Engineering"
 description: "If you're going to try, start with a research"
 imageFront: "images/blog/meaningful-software-engineering/yin-yang-front.png"
 imageFrontHeight: "180"
+imageHeader: "images/blog/meaningful-software-engineering/yin-yang-header.png"
 imageFooter: "images/blog/meaningful-software-engineering/yin-yang-2.png"
 ---
 
