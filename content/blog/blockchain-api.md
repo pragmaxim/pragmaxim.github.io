@@ -4,7 +4,7 @@ title: "Blockchain API"
 description: "Explorers, wallets, you name it"
 imageFront: "images/blog/blockchain-api/blockchain-logo.png"
 imageFrontHeight: "180"
-imageHeader: "images/blog/blockchain-api/blockchain-header.png"
+imageHeader: "images/blog/blockchain-api/index-header.png"
 ---
 
 When you design a new blockchain explorer, commercial API, or wallet backend, start with two questions: **what can the node answer on its own** over its standard API, and **what can't it**? Everything you end up building — the index — lives in the gap between the two.

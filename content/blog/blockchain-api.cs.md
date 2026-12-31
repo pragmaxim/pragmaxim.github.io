@@ -4,7 +4,7 @@ title: "Blockchain API"
 description: "Explorery, peněženky, na co si vzpomenete"
 imageFront: "images/blog/blockchain-api/blockchain-logo.png"
 imageFrontHeight: "180"
-imageHeader: "images/blog/blockchain-api/blockchain-header.png"
+imageHeader: "images/blog/blockchain-api/index-header.png"
 ---
 
 Když navrhujete nový blockchain explorer, komerční API nebo backend peněženky, začněte dvěma otázkami: **na co umí odpovědět samotný node** přes své standardní API a **na co ne**? Všechno, co nakonec postavíte, tedy index, leží v mezeře mezi nimi.
