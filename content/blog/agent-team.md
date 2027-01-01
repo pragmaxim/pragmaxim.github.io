@@ -1,7 +1,7 @@
 ---
 date: 2026-12-30T12:00:00+01:00
-title: "A team of agents: architect, manager, reviewer and engineers"
-description: "Four kinds of agents, and you talk to two of them"
+title: "AI team: architect, manager, reviewer and engineers"
+description: "You name the job. They bring the crew."
 imageFront: "images/blog/agent-team/team-logo.png"
 imageFrontHeight: "180"
 imageHeader: "images/blog/agent-team/team-header.png"
