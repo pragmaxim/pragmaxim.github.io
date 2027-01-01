@@ -1,7 +1,7 @@
 ---
 date: 2026-12-30T12:00:00+01:00
 title: "AI tým: architekt, manažer, reviewer a inženýři"
-description: "Vy máte kšeft. Oni mají partu."
+description: "Jak dlouhodobě zkrotit složitost"
 imageFront: "images/blog/agent-team/team-logo.png"
 imageFrontHeight: "180"
 imageHeader: "images/blog/agent-team/team-header.png"

@@ -1,7 +1,7 @@
 ---
 date: 2026-12-30T12:00:00+01:00
 title: "AI team: architect, manager, reviewer and engineers"
-description: "You name the job. They bring the crew."
+description: "How to tame complexity in the long term"
 imageFront: "images/blog/agent-team/team-logo.png"
 imageFrontHeight: "180"
 imageHeader: "images/blog/agent-team/team-header.png"
