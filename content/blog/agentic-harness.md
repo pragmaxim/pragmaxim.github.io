@@ -1,7 +1,7 @@
 ---
 date: 2026-12-30T00:00:00+01:00
 title: "Harness, specialized for blockchain indexers"
-description: "Good habits for a coding agent"
+description: "A pipeline, forged out of good habits"
 imageFront: "images/blog/agentic-harness/robot-logo.png"
 imageFrontHeight: "180"
 imageHeader: "images/blog/agentic-harness/robot-header.png"
