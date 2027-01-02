@@ -1,7 +1,7 @@
 ---
 date: 2026-12-31T00:00:00+01:00
 title: "Indexing blockchain nodes autonomously without handing over the keys"
-description: "Seven accounts and one missing arrow"
+description: "Sandbox the exposed to isolate the privileged"
 imageFront: "images/blog/agentic-harness-sandboxing/keyholes-logo.png"
 imageFrontHeight: "180"
 imageHeader: "images/blog/agentic-harness-sandboxing/keyholes-header.png"
