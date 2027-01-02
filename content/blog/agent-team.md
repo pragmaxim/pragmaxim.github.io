@@ -7,7 +7,7 @@ imageFrontHeight: "180"
 imageHeader: "images/blog/agent-team/team-header.png"
 ---
 
-Using only one agent as most people started with in past years is doable for small projects. Complex projects need a team of agents. After [many attempts](../../presentations/project-development-ai-guide/) to find something that suits me, I found a sweet spot in just 4 kinds:
+Using only one agent as most people started with in past years is doable for small projects. Complex projects require a team of agents. You can think of developing a complex project like a tree that branches out, much like an organizational hierarchy. With Claude, you can achieve this by supervising agents in layers. After [many attempts](../../presentations/project-development-ai-guide/) to find something that suits me, I found a sweet spot in just 4 kinds:
 
 | Who | Started by | Does | Hands over |
 |---|---|---|---|
